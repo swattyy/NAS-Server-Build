@@ -26,4 +26,4 @@ The PDF guide (`docs/NAS-Implementation-Guide.pdf`) walks through:
 
 ## Author
 
-**swatyy**
+**Skyler Watson** · [skylerwatson.io](https://skylerwatson.io) · [GitHub](https://github.com/swattyy)
