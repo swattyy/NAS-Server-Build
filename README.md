@@ -6,9 +6,11 @@ Built a network attached storage server from scratch using Ubuntu Linux and Samb
 
 This project documents the end-to-end process of building a functional NAS server. Everything from initial VM setup through final network share testing is covered in the implementation guide. The goal was to learn Linux server administration, networking fundamentals, and file sharing protocols by actually building the thing.
 
-## What's Inside
+## The guide
 
-The PDF guide (`docs/NAS-Implementation-Guide.pdf`) walks through:
+**Start here: [docs/GUIDE.md](docs/GUIDE.md)**
+
+The guide walks through:
 
 - **VMware Setup** -- Creating and configuring the virtual machine environment
 - **Ubuntu Installation** -- OS install and initial system configuration
@@ -17,12 +19,15 @@ The PDF guide (`docs/NAS-Implementation-Guide.pdf`) walks through:
 - **User & Group Management** -- Access control and permissions
 - **Network Access Testing** -- Verifying connectivity and share access from client machines
 
-## Tech Stack
+[`docs/NAS-Implementation-Guide.pdf`](docs/NAS-Implementation-Guide.pdf) is the original write-up. `GUIDE.md` follows the same steps with corrected commands (lowercase, current `parted` syntax, a read-only share that is actually read-only) and adds the setup steps the PDF skipped. Its last section lists every change.
+
+## Tech
 
 - Ubuntu Linux
-- Samba
-- VMware
-- Networking (TCP/IP, SMB)
+- VMware Workstation
+- GNU parted, ext4, `/etc/fstab`
+- Samba (SMB file sharing)
+- Linux users, groups, and permissions
 
 ## Author
 
